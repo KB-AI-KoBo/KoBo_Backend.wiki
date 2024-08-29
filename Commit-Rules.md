@@ -1,5 +1,3 @@
-# KoBo_Backend Commit Message Rules
-
 타입 이름 | 내용
 -- | --
 feat | 새로운 기능에 대한 커밋
